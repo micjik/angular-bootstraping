@@ -1,0 +1,19 @@
+npx @angular/cli@19 new <project-name> --no-standalone
+
+
+npx @angular/cli@19 new angular-bootstraping --no-standalone
+√ Which stylesheet format would you like to use? CSS             [
+https://developer.mozilla.org/docs/Web/CSS                     ]
+√ Do you want to enable Server-Side Rendering (SSR) and Static Site Generation (SSG/Prerendering)?
+No
+Note that in your public file you have your asset which comprises of images, styles, fonts. so we can keep all our static file here.
+Transpilation is the process of converting from typescript to javascript
+app.component.spec.ts is like unit testing
+app.component.ts 
+you only run npm run dev at the end of development
+npm run dev - is for production
+npm start - dev
+HMR - hot module reload
+
+
+
