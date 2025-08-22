@@ -1,0 +1,3 @@
+Command to generate component
+
+ng new generate componentname
